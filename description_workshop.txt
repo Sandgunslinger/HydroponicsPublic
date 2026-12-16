@@ -1,0 +1,7 @@
+Adds growbeds which allow passive automatic production of some vanilla plants. Growbeds will steadily accumulate their associated item, up to a configurable capacity, which can be collected by right-click interacting with the growbed. Growbeds require a Tinker's Workbench to craft. Herb growbeds require the planters purchaseable from the Dryad. Recipes can be searched using the Guide or another mod.
+
+Version Notes:
+(0.2.0) Added medium growbeds. Added growbeds for the following: Sunflower, Cactus, Pumpkin, Coral. Number of items produced per cycle by "block" type plants is now configurable.
+(0.1.2) Added growbeds for the following: Mushroom, Vile Mushroom, Vicious Mushroom, Glowing Mushroom. All require the blocks and seeds of the respective grasses they grow on. Glowing Mushrooms grow in batches of 10.
+(0.1.1) Added configurable values for growbed capacity and growth speed. Defaults are now 60 capacity and 120 seconds per herb.
+(0.1.0) Added potion herb growbeds.
