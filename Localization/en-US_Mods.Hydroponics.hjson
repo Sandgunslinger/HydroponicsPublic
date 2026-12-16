@@ -1,0 +1,191 @@
+Items: {
+	GrowbedDaybloomItem: {
+		DisplayName: Daybloom Growbed
+		Tooltip: Automatically generates dayblooms over time
+	}
+
+	GrowbedBlinkrootItem: {
+		DisplayName: Blinkroot Growbed
+		Tooltip: Automatically generates blinkroot over time
+	}
+
+	GrowbedDeathweedItem: {
+		DisplayName: Deathweed Growbed
+		Tooltip: Automatically generates deathweed over time
+	}
+
+	GrowbedFireblossomItem: {
+		DisplayName: Fireblossom Growbed
+		Tooltip: Automatically generates fireblossoms over time
+	}
+
+	GrowbedMoonglowItem: {
+		DisplayName: Moonglow Growbed
+		Tooltip: Automatically generates moonglows over time
+	}
+
+	GrowbedWaterleafItem: {
+		DisplayName: Waterleaf Growbed
+		Tooltip: Automatically generates waterleaf over time
+	}
+
+	GrowbedShiverthornItem: {
+		DisplayName: Shiverthorn Growbed
+		Tooltip: Automatically generates shiverthorns over time
+	}
+
+	GrowbedViciousMushroomItem: {
+		DisplayName: Vicious Mushroom Growbed
+		Tooltip: Automatically generates vicious mushrooms over time
+	}
+
+	GrowbedVileMushroomItem: {
+		DisplayName: Vile Mushroom Growbed
+		Tooltip: Automatically generates vile mushrooms over time
+	}
+
+	GrowbedGlowingMushroomItem: {
+		DisplayName: Glowing Mushroom Growbed
+		Tooltip: Automatically generates glowing mushrooms over time
+	}
+
+	GrowbedMushroomItem: {
+		DisplayName: Mushroom Growbed
+		Tooltip: Automatically generates mushrooms over time
+	}
+
+	GrowbedSunflowerItem: {
+		DisplayName: Sunflower Growbed
+		Tooltip: Automatically generates sunflowers over time
+	}
+
+	GrowbedCoralItem: {
+		DisplayName: Coral Growbed
+		Tooltip: Automatically generates coral over time
+	}
+
+	GrowbedPumpkinItem: {
+		DisplayName: Pumpkin Growbed
+		Tooltip: Automatically generates pumpkins over time
+	}
+
+	GrowbedCactusItem: {
+		DisplayName: Cactus Growbed
+		Tooltip: Automatically generates cactus over time
+	}
+}
+
+Tiles: {
+	GrowbedDaybloom.MapEntry: Daybloom Growbed
+	GrowbedBlinkroot.MapEntry: Blinkroot Growbed
+	GrowbedDeathweed.MapEntry: Deathweed Growbed
+	GrowbedFireblossom.MapEntry: Fireblossom Growbed
+	GrowbedMoonglow.MapEntry: Moonglow Growbed
+	GrowbedWaterleaf.MapEntry: Waterleaf Growbed
+	GrowbedShiverthorn.MapEntry: Shiverthorn Growbed
+	GrowbedGlowingMushroom.MapEntry: Glowing Mushroom Growbed
+	GrowbedMushroom.MapEntry: Mushroom Growbed
+	GrowbedViciousMushroom.MapEntry: Vicious Mushroom Growbed
+	GrowbedVileMushroom.MapEntry: Vile Mushroom Growbed
+	GrowbedSunflower.MapEntry: Sunflower Growbed
+	GrowbedCoral.MapEntry: Coral Growbed
+	GrowbedPumpkin.MapEntry: Pumpkin Growbed
+	GrowbedCactus.MapEntry: Cactus Growbed
+}
+
+Configs: {
+	GrowbedConfig: {
+		DisplayName: Growbed Config
+
+		Headers: {
+			Misc: Misc
+			Capacity: Growbed Capacity
+			Growth: Growth Time (Seconds)
+		}
+
+		blockProduction: {
+			Label: Block Production
+			Tooltip: Number of items generated at a time for "block" type items (e.g. Glowing Mushroom, Pumpkin, Cactus)
+		}
+
+		SecondsPerHerb: {
+			Tooltip: ""
+			Label: Herbs
+		}
+
+		SecondsPerMushroom: {
+			Label: Mushroom
+			Tooltip: ""
+		}
+
+		SecondsPerViMushroom: {
+			Label: Vile & Vicious Mushroom
+			Tooltip: ""
+		}
+
+		SecondsPerGlowingMushroom: {
+			Label: Glowing Mushroom
+			Tooltip: ""
+		}
+
+		SecondsPerSunflower: {
+			Label: Sunflower
+			Tooltip: ""
+		}
+
+		SecondsPerCoral: {
+			Label: Coral
+			Tooltip: ""
+		}
+
+		SecondsPerPumpkin: {
+			Label: Pumpkin
+			Tooltip: ""
+		}
+
+		SecondsPerCactus: {
+			Label: Cactus
+			Tooltip: ""
+		}
+
+		MaxCapacityHerb: {
+			Label: Herbs
+			Tooltip: ""
+		}
+
+		MaxCapacityMushroom: {
+			Label: Mushroom
+			Tooltip: ""
+		}
+
+		MaxCapacityViMushroom: {
+			Label: Vile & Vicious Mushroom
+			Tooltip: ""
+		}
+
+		MaxCapacityGlowingMushroom: {
+			Label: Glowing Mushroom
+			Tooltip: ""
+		}
+
+		MaxCapacitySunflower: {
+			Label: Sunflower
+			Tooltip: ""
+		}
+
+		MaxCapacityCoral: {
+			Label: Coral
+			Tooltip: ""
+		}
+
+		MaxCapacityPumpkin: {
+			Label: Pumpkin
+			Tooltip: ""
+		}
+
+		MaxCapacityCactus: {
+			Label: Cactus
+			Tooltip: ""
+		}
+	}
+}
